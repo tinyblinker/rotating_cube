@@ -1,10 +1,13 @@
 CC := gcc
 CFLAGS := -O0
 LDLIBS := -lm
-BIN_DIR := bin
+BIN_DIR := ./bin
 SRC_DIR := .
 
-build: $(BIN_DIR)
+run: build
+	$(BIN_DIR)/main
+
+build: clean $(BIN_DIR)
 	$(CC) $(CFLAGS) -o $(BIN_DIR)/main $(SRC_DIR)/main.c $(LDLIBS)
 
 $(BIN_DIR):
