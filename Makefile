@@ -1,5 +1,5 @@
 CC := gcc
-CFLAGS := -O0
+CFLAGS := -O0 -g
 LDLIBS := -lm
 BIN_DIR := ./bin
 SRC_DIR := .
